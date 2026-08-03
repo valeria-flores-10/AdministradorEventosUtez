@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Estilos específicos para la pantalla de Calendario
+   ========================================================================== */
+
+/* Barra de control de meses superior */
+.calendar-header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 180px; /* Gran separación idéntica al diseño */
+    margin-top: 20px;
+}
+
+.calendar-month-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+/* Botón cuadrado con flecha verde */
+.btn-calendar-arrow {
+    width: 42px;
+    height: 42px;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-calendar-arrow i {
+    color: #009574; /* Flecha verde institucional */
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.btn-calendar-arrow:hover {
+    background-color: #f8f9fa;
+    border-color: #009574;
+}
+
+/* Estructura de la Tabla del Mes */
+.calendar-wrapper {
+    background: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Fuerza a que todas las columnas midan exactamente lo mismo */
+}
+
+/* Encabezados de los días (Domingo, Lunes, etc.) */
+.calendar-table th {
+    text-align: center;
+    padding: 15px 10px;
+    font-weight: 700;
+    color: #000000;
+    font-size: 1.05rem;
+    background-color: #ffffff;
+}
+
+/* Celdas de los días */
+.calendar-table td {
+    height: 105px; /* Altura fija para que la cuadrícula se vea amplia */
+    border: 1px solid #000000; /* Borde oscuro idéntico a la imagen */
+    padding: 12px;
+    vertical-align: top;
+    position: relative;
+    background-color: #ffffff;
+}
+
+/* Alineación de los números de los días */
+.day-number {
+    font-weight: 500;
+    color: #000000;
+    font-size: 1.05rem;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+/* Celdas inactivas que no pertenecen al mes */
+.calendar-table td.empty-cell {
+    background-color: #ffffff;
+}
+
+/* Distintivo ovalado interno para los eventos programados */
+.calendar-event-tag {
+    background-color: #00ca9d; /* Verde agua de tus etiquetas */
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 5px 12px;
+    border-radius: 15px;
+    width: 90%;
+    margin: 5px auto 0 auto;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
