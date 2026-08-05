@@ -42,7 +42,7 @@
         <div class="col-12 col-md-6 col-lg-4">
             <div>
                 <div>
-                    <img src="assets/img/logoUTEZ.png" width="150px" height="90px">
+                    <img src="assets/img/logoUtez.png" width="150px" height="90px">
                 </div>
                          <br>
                         <h4 class="fw-bold">Iniciar sesión</h4>

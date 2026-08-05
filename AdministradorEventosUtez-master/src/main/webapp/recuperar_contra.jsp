@@ -34,7 +34,7 @@
 
         <!-- Logotipo UTEZ -->
         <div>
-            <img src="assets/img/logoUTEZ.png" width="130px" height="auto" style="margin-bottom: 20px;">
+            <img src="assets/img/logoUtez.png" width="130px" height="auto" style="margin-bottom: 20px;">
         </div>
 
         <!-- Títulos -->

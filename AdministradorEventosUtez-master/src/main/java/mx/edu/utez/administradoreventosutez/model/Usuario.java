@@ -5,34 +5,45 @@ public class Usuario {
     private String nombre;
     private String apellidoM;
     private String apellidoP;
-    private String email;
+    private String correo;
     private String telefono;
     private String contra;
-    private String codigo_recupera;
+    private String codigo_recuperacion;
+    private String rol;
 
     public Usuario() {
     }
 
 
-    public Usuario(int id, String nombre, String apellidoM, String apellidoP, String email, String telefono, String contra) {
+    public Usuario(int id, String nombre, String apellidoM, String apellidoP, String correo, String telefono, String contra, String rol) {
         this.id = id;
         this.nombre = nombre;
         this.apellidoM = apellidoM;
         this.apellidoP = apellidoP;
-        this.email = email;
+        this.correo = correo;
         this.telefono = telefono;
         this.contra = contra;
+        this.rol = rol;
     }
 
-    public Usuario(int id, String nombre, String apellidoM, String apellidoP, String email, String telefono, String contra, String codigo_recupera) {
+    public Usuario(int id, String nombre, String apellidoM, String apellidoP, String correo, String telefono, String contra, String codigo_recuperacion, String rol) {
         this.id = id;
         this.nombre = nombre;
         this.apellidoM = apellidoM;
         this.apellidoP = apellidoP;
-        this.email = email;
+        this.correo = correo;
         this.telefono = telefono;
         this.contra = contra;
-        this.codigo_recupera = codigo_recupera;
+        this.codigo_recuperacion = codigo_recuperacion;
+        this.rol = rol;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public String getNombre() {
@@ -59,12 +70,12 @@ public class Usuario {
         this.apellidoP = apellidoP;
     }
 
-    public String getEmail() {
-        return email;
+    public String getCorreo() {
+        return correo;
     }
 
-    public void setEmail(String email) {
-        this.email = email;
+    public void setCorreo(String email) {
+        this.correo = email;
     }
 
     public String getTelefono() {
@@ -86,14 +97,22 @@ public class Usuario {
     @Override
     public String toString() {
         return nombre + ',' + apellidoM + ',' + apellidoP +  ',' +
-                ',' + email + ',' + telefono + ',' + contra;
+                ',' + correo + ',' + telefono + ',' + contra;
     }
 
     public String getCodigo_recuperacion() {
-        return codigo_recupera;
+        return codigo_recuperacion;
     }
 
     public void setCodigo_recuperacion(String codigo_recuperacion) {
-        this.codigo_recupera = codigo_recuperacion;
+        this.codigo_recuperacion = codigo_recuperacion;
+    }
+
+    public String getRol() {
+        return rol;
+    }
+
+    public void setRol(String rol) {
+        this.rol = rol;
     }
 }
