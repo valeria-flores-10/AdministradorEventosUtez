@@ -1,0 +1,146 @@
+/* Quitamos márgenes por defecto para que ocupe el 100% de la pantalla */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Bai Jamjuree, sans-serif;
+    font-size: 16px;
+}
+
+/* Contenedor principal en pantalla completa */
+.login-wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh; /* Fuerza a que ocupe todo el alto del monitor */
+}
+
+/* BARRA LATERAL AZUL */
+.sidebar-azul {
+    width: 17%; /* Ocupa una cuarta parte de la pantalla */
+    background-color: #002E60; /* El azul marino institucional de la UTEZ */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0; /* Evita que el contenido derecho aplaste el menú */
+}
+
+.sidebar-content h2 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+/* Estilo para el círculo blanco del icono */
+.icono-contenedor {
+    width: 120px;
+    height: 120px;
+    background-color: #ffffff;
+    border-radius: 50%; /* Lo hace un círculo perfecto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border: 2px dashed #ffffff; /* Opcional: el efecto punteado de tu imagen */
+    padding: 15px;
+}
+
+.icono-contenedor img {
+    width: 100%;
+    height: auto;
+}
+
+/* CONTENEDOR DEL FORMULARIO */
+.form-container {
+    width: 83%; /* Ocupa las tres cuartas partes restantes */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 20%;
+    background-color: #ffffff;
+}
+
+.flecha-regresar {
+    position: absolute;
+    top: 30px;          /* Distancia desde el borde superior de la pantalla */
+    left: 20%;         /* Distancia desde la barra azul lateral */
+    color: #000000;     /* Color negro para la flecha */
+    font-size: 1.5rem;  /* Tamaño del icono */}
+
+/* Efecto visual opcional cuando pasas el ratón encima */
+.flecha-regresar:hover {
+    color: #002E60;     /* Cambia al azul institucional al pasar el cursor */
+}
+
+.form-control{
+    width: 563px ;
+    height: 44px;
+}
+
+.btn{
+    background-color: #002E60;
+    color: #ffffff;
+    border-radius: 4px;
+    text-align: center;
+    width: 563px ;
+    height: 44px;
+}
+.btn:hover{
+    background-color: #009574;
+    color: #ffffff;
+}
+.contra{
+    text-decoration: none;
+    color: #000000;
+    text-align: center;
+    align-items: center;
+}
+.form-label{
+    font-family: Bai Jamjuree, sans-serif;
+    font-size: 16px;
+}
+.bire{
+    font-size: 6rem;
+}
+/* Contenedor relativo: Clave para que el ojo se quede a la derecha */
+.password-wrapper {
+    position: relative;
+    width: 563px; /* O el ancho fijo que uses, ej: 563px */
+}
+
+/* El input recupera su alineación normal a la izquierda */
+.password-wrapper input {
+    width: 563px;
+    height: 44px;
+    padding: 10px 40px 10px 12px; /* 40px a la derecha evita que el texto tape al ojo */
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Botón del ojo flotando a la derecha */
+.toggle-password {
+    position: absolute;
+    right: 12px;         /* Lo pega al borde derecho del input */
+    top: 50%;            /* Lo centra verticalmente */
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    color: #c2c2c2;      /* Color gris de Bootstrap */
+    font-size: 18px;
+}
+
+.toggle-password:hover {
+    color: #212529;
+}

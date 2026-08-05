@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Estilos específicos para la pantalla de Mis Reservas
+   ========================================================================== */
+
+/* Barra de pestañas superiores */
+.tabs-container {
+    display: flex;
+    border-bottom: 2px solid #ebedf2;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.tab-link {
+    flex-grow: 1;
+    text-align: center;
+    padding: 12px 0;
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px; /* Alineación perfecta sobre el borde */
+}
+
+.tab-link.active {
+    border-bottom-color: #000000; /* Línea negra gruesa inferior */
+    color: #000000;
+}
+
+.tab-link:hover:not(.active) {
+    color: #002E60;
+    background-color: #f8f9fa;
+}
+
+/* Tarjeta elástica horizontal de Reservas */
+.reservation-card {
+    background-color: #ffffff;
+    border: 1px solid #ebedf2;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.01);
+}
+
+.reservation-img {
+    width: 240px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 25px;
+    flex-shrink: 0;
+}
+
+.reservation-body {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-self: stretch;
+}
+
+.reservation-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.reservation-details h5 {
+    font-size: 1.15rem;
+    max-width: 450px;
+    line-height: 1.35;
+}
+
+.reservation-status-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    min-width: 250px;
+}
+
+/* Óvalo celeste "Confirmada" */
+.badge-status-confirmed {
+    color: #007bff;
+    background-color: #e6f2ff;
+    border: 1px solid #b3d7ff;
+    padding: 6px 28px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Botón Azul Marino: Cancelar reserva */
+.btn-cancel-reservation {
+    background-color: #002E60;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    width: 100%;
+    text-align: center;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+.btn-cancel-reservation:hover {
+    background-color: #001f40;
+    color: #ffffff;
+}
