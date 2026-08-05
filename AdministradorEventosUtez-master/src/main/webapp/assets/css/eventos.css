@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Nuevos estilos para la pantalla de Eventos Disponibles
+   ========================================================================== */
+
+/* Contenedor relativo para meter el icono de lupa dentro de la caja de texto */
+.search-wrapper {
+    position: relative;
+    max-width: 450px;
+    width: 100%;
+}
+
+.search-input {
+    padding-left: 45px !important;
+    height: 46px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999999;
+    font-size: 1.1rem;
+    z-index: 5;
+}
+
+/* Selectores de categoría personalizados */
+.select-custom {
+    height: 46px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    color: #bcbcbc;
+    font-size: 0.95rem;
+}
+
+/* Rediseño de tarjeta horizontal expandida */
+.event-card-wide {
+    background-color: #ffffff;
+    border: 1px solid #ebedf2;
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.01);
+}
+
+.event-img-wide {
+    width: 250px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 25px;
+    flex-shrink: 0;
+}
+
+.event-body-wide {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-self: stretch;
+}
+
+.event-text-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.event-title {
+    font-size: 1.15rem;
+    max-width: 450px;
+    line-height: 1.35;
+}
+
+.event-actions-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    min-width: 260px;
+}
+
+/* Distintivo ovalado verde de Categoría ("Deportivo") */
+.badge-category {
+    border: 1.5px solid #009574;
+    color: #009574;
+    background-color: transparent;
+    padding: 4px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+/* Botón Azul Oscuro: Reservar */
+.btn-action-primary {
+    background-color: #002E60;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    transition: background-color 0.2s;
+    font-size: 0.95rem;
+}
+
+.btn-action-primary:hover {
+    background-color: #001f40;
+    color: #ffffff;
+}
+
+/* Botón Blanco con borde Azul: Ver detalles */
+.btn-action-secondary {
+    border: 1.5px solid #002E60;
+    color: #002E60;
+    background-color: transparent;
+    font-weight: bold;
+    padding: 9px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.2s;
+    font-size: 0.95rem;
+}
+
+.btn-action-secondary:hover {
+    background-color: #002E60;
+    color: #ffffff;
+}
+
+/* Estilos de la Paginación Inferior */
+.pagination-custom .page-link {
+    color: #002E60;
+    border: none;
+    background-color: #f1f3f7;
+    margin: 0 4px;
+    border-radius: 6px !important;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.pagination-custom .page-item.active .page-link {
+    background-color: #002E60;
+    color: #ffffff;
+}
+
+.pagination-custom .page-link:hover:not(.active) {
+    background-color: #e2e6ea;
+    color: #002E60;
+}

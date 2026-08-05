@@ -4,7 +4,11 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
+<<<<<<< HEAD
         <option value="$PROJECT_DIR$/AdministradorEventosUtez-master/AdministradorEventosUtez-master/pom.xml" />
+=======
+        <option value="$PROJECT_DIR$/AdministradorEventosUtez-master/pom.xml" />
+>>>>>>> 1c632103be9eaec51242b277da19f5fc3c6b025b
       </list>
     </option>
   </component>

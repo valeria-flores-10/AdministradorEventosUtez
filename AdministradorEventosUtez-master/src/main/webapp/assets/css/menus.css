@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Bai Jamjuree, sans-serif;
+    font-size: 16px;
+}
+
+/* Contenedor principal de la barra lateral */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #ffffff;
+    border-right: 1px solid #b2b2b2;
+    padding: 20px 15px;
+    box-sizing: border-box;
+    font-family: bai Jamjuree, sans-serif;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0; /* Evita que el contenido derecho aplaste el menú */
+}
+
+/* Control del tamaño del logotipo */
+.logo-custom {
+    max-width: 140px;
+    height: auto;
+}
+
+/* Links personalizados del menú */
+.nav-link-custom {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espacio entre icono y texto */
+    padding: 12px 20px;
+    color: #333333;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    font-size: 16px;
+}
+
+/* Estado activo (Elemento seleccionado: Inicio) */
+.nav-link-custom.active-custom {
+    background-color: #002E60; /* Azul oscuro */
+    color: #ffffff;
+}
+
+/* Efecto Hover para los elementos no activos */
+.nav-link-custom:hover:not(.active-custom) {
+    background-color: #002E60;
+    color: #ffffff;
+}
+
+/* Avatar circular del usuario */
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #e3f2fd; /* Fondo azul claro por si no carga la imagen */
+}
+
+/* Botón de Cerrar Sesión estilizado */
+.btn-logout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #002E60;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn-logout:hover {
+    background-color: #009574; /* Un tono más oscuro al pasar el cursor */
+    color: #ffffff;
+}
+
+/* Estilos estructurales para unir la barra y el contenido */
+body {
+    background-color: #ffffff;
+}
+.main-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+.content-container {
+    flex-grow: 1;
+    padding: 40px;
+    max-width: 1100px;
+}
+.card-custom {
+    background: #ffffff;
+    border: 1px solid #ebedf2;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+.form-label-custom {
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 8px;
+}
+.form-control-custom {
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 12px;
+    background-color: #ffffff;
+}
+.form-control-custom:disabled, .form-control-custom[readonly] {
+    background-color: #ffffff;
+    color: #bcbcbc;
+}
+.input-group-password {
+    position: relative;
+}
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6c757d;
+    z-index: 10;
+}
+.btn-submit-custom {
+    background-color: #008f68; /* Verde institucional del botón guardar */
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    width: 400px;
+    max-width: 100%;
+    transition: background-color 0.2s;
+}
+.btn-submit-custom:hover {
+    background-color: #002E60;
+    color: #ffffff;}
+
+/* Estilos personalizados para las tarjetas de eventos */
+.event-card {
+    background-color: #ffffff;
+    border: 1px solid #ebedf2;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.01);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.event-img {
+    width: 240px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 25px;
+    flex-shrink: 0;
+}
+.event-info {
+    flex-grow: 1;
+}
+.btn-details {
+    border: 1.5px solid #002e60;
+    color: #002e60;
+    background-color: transparent;
+    font-weight: bold;
+    padding: 8px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+.btn-details:hover {
+    background-color: #002e60;
+    color: #ffffff;
+}
